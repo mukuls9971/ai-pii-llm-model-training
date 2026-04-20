@@ -111,6 +111,33 @@ The Space is a lightweight demo for the public PII model and is referenced again
 
 All third-party models and datasets remain under their original upstream licenses and terms. This repository does not relicense them.
 
+## Validation Results
+
+### General PII Detection (XLM-RoBERTa, 13 entity types)
+
+Fine-tuned `FacebookAI/xlm-roberta-base` on `ai4privacy/pii-masking-200k` across 13 PII entity types.
+
+| Metric | Score |
+|--------|-------|
+| Precision | 0.9445 |
+| Recall | 0.9524 |
+| F1 | **0.9485** |
+
+Strong entities: SSN (0.996), Email (0.994), Username (0.982), Phone (0.972). Remaining weak spot: DOB (0.664 — format fragmentation).
+
+### Indian Address NER (MuRIL, 8-component schema)
+
+Fine-tuned `google/muril-base-cased` on a synthetic Indian address corpus (26,728 examples across Devanagari, English, Hinglish). Schema: HOUSE, BUILDING, STREET, LANDMARK, LOCALITY, CITY, STATE, PIN (optional).
+
+| Metric | Score |
+|--------|-------|
+| Token F1 | 0.815 |
+| Span F1 | **0.909** |
+| PIN-present recall | 1.000 |
+| No-PIN recall | 0.896 |
+
+MuRIL significantly outperformed HingBERT (span F1 0.750).
+
 ## Reports And Benchmark Highlights
 
 Curated GitHub artifacts live under [`docs/artifacts`](docs/artifacts) and the benchmark narratives live under [`docs/reports`](docs/reports).
