@@ -1,0 +1,7 @@
+extends:
+  - ../base.yaml
+  - ../models/modernbert-base.yaml
+  - ../datasets/ai4privacy.yaml
+
+profile_name: modernbert-on-ai4privacy
+server: manual

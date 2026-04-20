@@ -1,0 +1,60 @@
+extends:
+  - ../base.yaml
+  - ../models/xlm-roberta-base.yaml
+  - ../datasets/ai4privacy.yaml
+
+profile_name: xlm-roberta-standard-pii-target
+server: lightning
+
+entities:
+  - FIRSTNAME
+  - LASTNAME
+  - EMAIL
+  - PHONENUMBER
+  - STREET
+  - CITY
+  - ZIPCODE
+  - DOB
+  - SSN
+  - ACCOUNTNUMBER
+  - CREDITCARDNUMBER
+  - USERNAME
+  - COMPANYNAME
+
+dataset:
+  split_seed: 42
+  validation_split_ratio: 0.1
+  test_split_ratio: 0.1
+
+training:
+  max_length: 256
+  subset_size: -1
+  epochs: 4
+  batch_size: 4
+  eval_batch_size: 8
+  gradient_accumulation_steps: 8
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  augmentation_probability: 0.0
+  use_weighted_loss: false
+  logging_steps: 50
+  save_strategy: epoch
+  eval_strategy: epoch
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: f1
+  early_stopping_patience: 2
+  push_to_hub: false
+  report_to: none
+  lora:
+    enabled: false
+
+evaluation:
+  subset_size: -1
+  batch_size: 8
+
+benchmark:
+  subset_size: 100
+  batch_size: 8
+  filter_english: true

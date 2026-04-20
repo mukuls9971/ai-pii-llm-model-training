@@ -1,0 +1,6 @@
+dataset:
+  schema: ai4privacy
+  name: ai4privacy/pii-masking-200k
+  split_seed: 42
+  validation_split_ratio: 0.1
+  test_split_ratio: 0.0

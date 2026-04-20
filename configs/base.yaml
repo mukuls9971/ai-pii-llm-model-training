@@ -1,0 +1,78 @@
+entities:
+  - USERAGENT
+  - IPV6
+  - BITCOINADDRESS
+  - ETHEREUMADDRESS
+  - EMAIL
+  - IP
+  - URL
+  - IBAN
+  - PASSWORD
+  - DATE
+  - CREDITCARDNUMBER
+  - FIRSTNAME
+  - LITECOINADDRESS
+  - PHONEIMEI
+  - NEARBYGPSCOORDINATE
+  - MASKEDNUMBER
+  - IPV4
+  - PHONENUMBER
+  - MAC
+  - JOBTITLE
+  - USERNAME
+  - COMPANYNAME
+  - DOB
+  - AMOUNT
+  - ACCOUNTNUMBER
+  - SSN
+  - VEHICLEVIN
+  - LASTNAME
+  - ZIPCODE
+  - STREET
+  - TIME
+  - ACCOUNTNAME
+  - CITY
+  - GENDER
+  - SECONDARYADDRESS
+
+run:
+  output_root: runs
+
+training:
+  max_length: 128
+  subset_size: 5000
+  output_root: runs
+  epochs: 3
+  batch_size: 8
+  eval_batch_size: 16
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.0
+  weight_decay: 0.01
+  augmentation_probability: 0.3
+  use_weighted_loss: true
+  logging_steps: 10
+  save_strategy: epoch
+  eval_strategy: epoch
+  save_total_limit: 3
+  load_best_model_at_end: true
+  metric_for_best_model: f1
+  early_stopping_patience: null
+  push_to_hub: false
+  report_to: none
+  resume_from_checkpoint: null
+  lora:
+    enabled: true
+    r: 8
+    alpha: 16
+    dropout: 0.1
+    target_modules: []
+
+evaluation:
+  subset_size: 50
+  batch_size: 16
+
+benchmark:
+  subset_size: 100
+  batch_size: 8
+  filter_english: true

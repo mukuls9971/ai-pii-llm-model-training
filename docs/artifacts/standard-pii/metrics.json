@@ -1,0 +1,480 @@
+{
+  "run_id": "20260419_182820_xlm-roberta-standard-pii-target-max128",
+  "profile_name": "xlm-roberta-standard-pii-target-max128",
+  "model": "FacebookAI/xlm-roberta-base",
+  "dataset": "ai4privacy/pii-masking-200k",
+  "train_samples": 34800,
+  "epochs": 4,
+  "max_length": 128,
+  "subset_size": -1,
+  "lang_filter": "en",
+  "system_info": {
+    "cpu": {
+      "physical_cores": 30,
+      "logical_cores": 30,
+      "cpu_percent": 2.0
+    },
+    "memory": {
+      "total_gb": 216.26,
+      "available_gb": 209.25,
+      "used_percent": 3.2
+    },
+    "gpu": {
+      "available": true,
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "device_count": 1,
+      "memory_total_gb": 39.49,
+      "memory_allocated_gb": 0.0,
+      "memory_reserved_gb": 0.0
+    }
+  },
+  "system_stats": {
+    "duration_seconds": 1215.749,
+    "memory_increase_mb": 1180.93,
+    "gpu_memory_allocated_mb": 3191.9,
+    "gpu_memory_reserved_mb": 5650.0,
+    "gpu_max_memory_allocated_mb": 5320.27
+  },
+  "training_metrics": {
+    "train_loss": 0.9070286491940565,
+    "train_runtime": 1181.9621,
+    "train_samples_per_second": 117.77,
+    "best_metric": 0.9484582154029495
+  },
+  "evaluation": {
+    "precision": 0.9445186174158137,
+    "recall": 0.9524308152580404,
+    "f1": 0.9484582154029495,
+    "accuracy": 0.991990395107342,
+    "overall_precision": 0.9445186174158137,
+    "overall_recall": 0.9524308152580404,
+    "overall_f1": 0.9484582154029495,
+    "overall_accuracy": 0.991990395107342,
+    "entity_metrics": {
+      "ACCOUNTNUMBER": {
+        "precision": 0.9689922480620154,
+        "recall": 0.984251968503937,
+        "f1": 0.9765625,
+        "number": "508"
+      },
+      "CITY": {
+        "precision": 0.9262820512820513,
+        "recall": 0.932258064516129,
+        "f1": 0.9292604501607716,
+        "number": "310"
+      },
+      "COMPANYNAME": {
+        "precision": 0.9662576687116564,
+        "recall": 0.9905660377358491,
+        "f1": 0.9782608695652174,
+        "number": "318"
+      },
+      "CREDITCARDNUMBER": {
+        "precision": 0.875,
+        "recall": 0.9130434782608695,
+        "f1": 0.8936170212765957,
+        "number": "506"
+      },
+      "DOB": {
+        "precision": 0.6850393700787402,
+        "recall": 0.6444444444444445,
+        "f1": 0.6641221374045801,
+        "number": "270"
+      },
+      "EMAIL": {
+        "precision": 0.9961759082217974,
+        "recall": 0.9923809523809524,
+        "f1": 0.9942748091603054,
+        "number": "525"
+      },
+      "FIRSTNAME": {
+        "precision": 0.9650630011454754,
+        "recall": 0.9639588100686499,
+        "f1": 0.9645105895821409,
+        "number": "1748"
+      },
+      "LASTNAME": {
+        "precision": 0.9481132075471698,
+        "recall": 0.9571428571428572,
+        "f1": 0.9526066350710901,
+        "number": "630"
+      },
+      "PHONENUMBER": {
+        "precision": 0.9705882352941176,
+        "recall": 0.9737704918032787,
+        "f1": 0.972176759410802,
+        "number": "305"
+      },
+      "SSN": {
+        "precision": 0.9949109414758269,
+        "recall": 0.9974489795918368,
+        "f1": 0.9961783439490446,
+        "number": "392"
+      },
+      "STREET": {
+        "precision": 0.9612403100775194,
+        "recall": 0.9738219895287958,
+        "f1": 0.9674902470741223,
+        "number": "382"
+      },
+      "USERNAME": {
+        "precision": 0.9757412398921833,
+        "recall": 0.9890710382513661,
+        "f1": 0.9823609226594301,
+        "number": "366"
+      },
+      "ZIPCODE": {
+        "precision": 0.8939051918735892,
+        "recall": 0.9317647058823529,
+        "f1": 0.9124423963133641,
+        "number": "425"
+      }
+    },
+    "seqeval_results": {
+      "ACCOUNTNUMBER": {
+        "precision": 0.9689922480620154,
+        "recall": 0.984251968503937,
+        "f1": 0.9765625,
+        "number": "508"
+      },
+      "CITY": {
+        "precision": 0.9262820512820513,
+        "recall": 0.932258064516129,
+        "f1": 0.9292604501607716,
+        "number": "310"
+      },
+      "COMPANYNAME": {
+        "precision": 0.9662576687116564,
+        "recall": 0.9905660377358491,
+        "f1": 0.9782608695652174,
+        "number": "318"
+      },
+      "CREDITCARDNUMBER": {
+        "precision": 0.875,
+        "recall": 0.9130434782608695,
+        "f1": 0.8936170212765957,
+        "number": "506"
+      },
+      "DOB": {
+        "precision": 0.6850393700787402,
+        "recall": 0.6444444444444445,
+        "f1": 0.6641221374045801,
+        "number": "270"
+      },
+      "EMAIL": {
+        "precision": 0.9961759082217974,
+        "recall": 0.9923809523809524,
+        "f1": 0.9942748091603054,
+        "number": "525"
+      },
+      "FIRSTNAME": {
+        "precision": 0.9650630011454754,
+        "recall": 0.9639588100686499,
+        "f1": 0.9645105895821409,
+        "number": "1748"
+      },
+      "LASTNAME": {
+        "precision": 0.9481132075471698,
+        "recall": 0.9571428571428572,
+        "f1": 0.9526066350710901,
+        "number": "630"
+      },
+      "PHONENUMBER": {
+        "precision": 0.9705882352941176,
+        "recall": 0.9737704918032787,
+        "f1": 0.972176759410802,
+        "number": "305"
+      },
+      "SSN": {
+        "precision": 0.9949109414758269,
+        "recall": 0.9974489795918368,
+        "f1": 0.9961783439490446,
+        "number": "392"
+      },
+      "STREET": {
+        "precision": 0.9612403100775194,
+        "recall": 0.9738219895287958,
+        "f1": 0.9674902470741223,
+        "number": "382"
+      },
+      "USERNAME": {
+        "precision": 0.9757412398921833,
+        "recall": 0.9890710382513661,
+        "f1": 0.9823609226594301,
+        "number": "366"
+      },
+      "ZIPCODE": {
+        "precision": 0.8939051918735892,
+        "recall": 0.9317647058823529,
+        "f1": 0.9124423963133641,
+        "number": "425"
+      },
+      "overall_precision": 0.9445186174158137,
+      "overall_recall": 0.9524308152580404,
+      "overall_f1": 0.9484582154029495,
+      "overall_accuracy": 0.991990395107342
+    }
+  },
+  "inference_benchmark": {
+    "latency_ms_p50": 6.91,
+    "latency_ms_p95": 7.55,
+    "throughput_samples_per_sec": 144.03,
+    "model_size_mb": 1074.81,
+    "peak_inference_memory_mb": 3196.52
+  },
+  "analysis": {
+    "generated_at": "2026-04-19T18:48:43.550662+00:00",
+    "training_dir": "runs/20260419_182820_xlm-roberta-standard-pii-target-max128",
+    "summary": {
+      "model": "FacebookAI/xlm-roberta-base",
+      "dataset": "ai4privacy/pii-masking-200k",
+      "train_samples": 34800,
+      "best_f1": 0.9484582154029495,
+      "best_epoch": 4,
+      "training_status": "normal",
+      "best_entity": {
+        "name": "SSN",
+        "precision": 0.9949,
+        "recall": 0.9974,
+        "f1": 0.9962,
+        "support": "392"
+      },
+      "worst_entity": {
+        "name": "DOB",
+        "precision": 0.685,
+        "recall": 0.6444,
+        "f1": 0.6641,
+        "support": "270"
+      }
+    },
+    "entity_performance": [
+      {
+        "name": "SSN",
+        "precision": 0.9949,
+        "recall": 0.9974,
+        "f1": 0.9962,
+        "support": "392"
+      },
+      {
+        "name": "EMAIL",
+        "precision": 0.9962,
+        "recall": 0.9924,
+        "f1": 0.9943,
+        "support": "525"
+      },
+      {
+        "name": "USERNAME",
+        "precision": 0.9757,
+        "recall": 0.9891,
+        "f1": 0.9824,
+        "support": "366"
+      },
+      {
+        "name": "COMPANYNAME",
+        "precision": 0.9663,
+        "recall": 0.9906,
+        "f1": 0.9783,
+        "support": "318"
+      },
+      {
+        "name": "ACCOUNTNUMBER",
+        "precision": 0.969,
+        "recall": 0.9843,
+        "f1": 0.9766,
+        "support": "508"
+      },
+      {
+        "name": "PHONENUMBER",
+        "precision": 0.9706,
+        "recall": 0.9738,
+        "f1": 0.9722,
+        "support": "305"
+      },
+      {
+        "name": "STREET",
+        "precision": 0.9612,
+        "recall": 0.9738,
+        "f1": 0.9675,
+        "support": "382"
+      },
+      {
+        "name": "FIRSTNAME",
+        "precision": 0.9651,
+        "recall": 0.964,
+        "f1": 0.9645,
+        "support": "1748"
+      },
+      {
+        "name": "LASTNAME",
+        "precision": 0.9481,
+        "recall": 0.9571,
+        "f1": 0.9526,
+        "support": "630"
+      },
+      {
+        "name": "CITY",
+        "precision": 0.9263,
+        "recall": 0.9323,
+        "f1": 0.9293,
+        "support": "310"
+      },
+      {
+        "name": "ZIPCODE",
+        "precision": 0.8939,
+        "recall": 0.9318,
+        "f1": 0.9124,
+        "support": "425"
+      },
+      {
+        "name": "CREDITCARDNUMBER",
+        "precision": 0.875,
+        "recall": 0.913,
+        "f1": 0.8936,
+        "support": "506"
+      },
+      {
+        "name": "DOB",
+        "precision": 0.685,
+        "recall": 0.6444,
+        "f1": 0.6641,
+        "support": "270"
+      }
+    ],
+    "error_analysis": {
+      "false_positive_count": 1091,
+      "false_negative_count": 1079,
+      "false_positive_examples": [
+        {
+          "sample_idx": 51,
+          "position": 22,
+          "predicted": "B-ZIPCODE",
+          "actual": "O",
+          "context": "##60 tom ##or ##row ."
+        },
+        {
+          "sample_idx": 51,
+          "position": 23,
+          "predicted": "B-ZIPCODE",
+          "actual": "O",
+          "context": "tom ##or ##row . This"
+        },
+        {
+          "sample_idx": 94,
+          "position": 123,
+          "predicted": "B-PHONENUMBER",
+          "actual": "O",
+          "context": ""
+        },
+        {
+          "sample_idx": 98,
+          "position": 5,
+          "predicted": "I-STREET",
+          "actual": "O",
+          "context": "Point Office ' s Plan"
+        },
+        {
+          "sample_idx": 111,
+          "position": 14,
+          "predicted": "B-USERNAME",
+          "actual": "O",
+          "context": "##1 filed personal injury claim"
+        }
+      ],
+      "false_negative_examples": [
+        {
+          "sample_idx": 9,
+          "position": 19,
+          "predicted": "O",
+          "actual": "B-DOB",
+          "context": "12 - 09 ##T ##12"
+        },
+        {
+          "sample_idx": 9,
+          "position": 20,
+          "predicted": "O",
+          "actual": "I-DOB",
+          "context": "- 09 ##T ##12 :"
+        },
+        {
+          "sample_idx": 9,
+          "position": 21,
+          "predicted": "O",
+          "actual": "I-DOB",
+          "context": "09 ##T ##12 : 49"
+        },
+        {
+          "sample_idx": 9,
+          "position": 22,
+          "predicted": "O",
+          "actual": "I-DOB",
+          "context": "##T ##12 : 49 :"
+        },
+        {
+          "sample_idx": 9,
+          "position": 23,
+          "predicted": "O",
+          "actual": "I-DOB",
+          "context": "##12 : 49 : 11"
+        }
+      ],
+      "top_confusion_pairs": {
+        "I-DOB \u2192 O": 460,
+        "O \u2192 I-CREDITCARDNUMBER": 443,
+        "I-CREDITCARDNUMBER \u2192 O": 320,
+        "O \u2192 I-DOB": 213,
+        "B-DOB \u2192 O": 87,
+        "O \u2192 B-CREDITCARDNUMBER": 57,
+        "O \u2192 I-ZIPCODE": 52,
+        "O \u2192 B-DOB": 44,
+        "O \u2192 B-FIRSTNAME": 38,
+        "O \u2192 B-ZIPCODE": 36
+      }
+    },
+    "training_dynamics": {
+      "best_epoch": 4,
+      "best_f1": 0.9485,
+      "final_train_loss": 0.1495,
+      "final_eval_loss": 0.0273,
+      "overfitting_detected": false,
+      "plateau_detected": false,
+      "epochs_trained": 4
+    },
+    "data_quality": {
+      "total_samples": 34800,
+      "imbalance_ratio": 82475.67,
+      "rare_entities": [
+        "I-SEX",
+        "I-CREDITCARDCVV",
+        "I-ORDINALDIRECTION"
+      ],
+      "class_distribution_top10": {
+        "O": 989708,
+        "I-USERAGENT": 67113,
+        "I-IPV6": 56417,
+        "I-BITCOINADDRESS": 50948,
+        "I-ETHEREUMADDRESS": 38465,
+        "I-EMAIL": 29150,
+        "I-IP": 28762,
+        "I-URL": 24525,
+        "I-IBAN": 22669,
+        "I-PASSWORD": 19465
+      },
+      "token_length_stats": {
+        "min": 9,
+        "max": 683,
+        "mean": 49.01373563218391,
+        "std": 21.785326334859356
+      }
+    },
+    "throughput": {
+      "train_samples_per_second": 117.77,
+      "eval_samples_per_second": 0.0,
+      "train_runtime_seconds": 1181.96,
+      "gpu_memory_used_gb": 5.2,
+      "gpu_utilization_percent": 0.0,
+      "estimated_full_dataset_hours": 0.47
+    },
+    "ai_prompt": "## PII Model Training Analysis\n\n### Performance Summary\n- Best F1: 0.9485\n- Best entity: SSN (F1=1.00)\n- Worst entity: DOB (F1=0.66)\n\n### Low Performing Entities (F1 < 0.7)\n- DOB: F1=0.66, Precision=0.69, Recall=0.64\n\n### Issues Detected\n1. Class imbalance: 82476:1 ratio\n2. Rare entities with <100 samples: 3\n\n### Error Analysis\n- False positives: 1091\n- False negatives: 1079\n- Top confusion pairs:\n  - B-DOB \u2192 O: 87\n  - I-DOB \u2192 O: 460\n  - B-PHONENUMBER \u2192 O: 1\n\n### Training Efficiency\n- Throughput: 117.8 samples/sec\n- GPU memory: 5.2 GB\n- Estimated full dataset: 0.5 hours\n\n---\nBased on this analysis, please suggest improvements for:\n1. Improving performance for: DOB\n3. Handling class imbalance"
+  },
+  "ai_prompt": "## PII Model Training Analysis\n\n### Performance Summary\n- Best F1: 0.9485\n- Best entity: SSN (F1=1.00)\n- Worst entity: DOB (F1=0.66)\n\n### Low Performing Entities (F1 < 0.7)\n- DOB: F1=0.66, Precision=0.69, Recall=0.64\n\n### Issues Detected\n1. Class imbalance: 82476:1 ratio\n2. Rare entities with <100 samples: 3\n\n### Error Analysis\n- False positives: 1091\n- False negatives: 1079\n- Top confusion pairs:\n  - B-DOB \u2192 O: 87\n  - I-DOB \u2192 O: 460\n  - B-PHONENUMBER \u2192 O: 1\n\n### Training Efficiency\n- Throughput: 117.8 samples/sec\n- GPU memory: 5.2 GB\n- Estimated full dataset: 0.5 hours\n\n---\nBased on this analysis, please suggest improvements for:\n1. Improving performance for: DOB\n3. Handling class imbalance"
+}

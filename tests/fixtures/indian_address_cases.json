@@ -1,0 +1,122 @@
+[
+  {
+    "id": "en_full_pin_1",
+    "text": "Please deliver the package to 14 MG Road Bengaluru Karnataka 560001",
+    "address_span": "14 MG Road Bengaluru Karnataka 560001",
+    "address_tokens": ["14", "MG", "Road", "Bengaluru", "Karnataka", "560001"],
+    "lang": "english",
+    "script": "latin",
+    "has_pin": true,
+    "positive": true
+  },
+  {
+    "id": "en_no_pin_1",
+    "text": "Send the parcel to Flat 4B Shanti Apartments Koramangala Bengaluru",
+    "address_span": "Flat 4B Shanti Apartments Koramangala Bengaluru",
+    "address_tokens": ["Flat", "4B", "Shanti", "Apartments", "Koramangala", "Bengaluru"],
+    "lang": "english",
+    "script": "latin",
+    "has_pin": false,
+    "positive": true
+  },
+  {
+    "id": "hinglish_pin_1",
+    "text": "Mera ghar 45 MG Road Bengaluru mein hai pincode 560001",
+    "address_span": "45 MG Road Bengaluru 560001",
+    "address_tokens": ["45", "MG", "Road", "Bengaluru", "560001"],
+    "lang": "hinglish",
+    "script": "latin",
+    "has_pin": true,
+    "positive": true
+  },
+  {
+    "id": "hinglish_no_pin_1",
+    "text": "Courier yahan bhejo Plot 7 Sector 21 Noida",
+    "address_span": "Plot 7 Sector 21 Noida",
+    "address_tokens": ["Plot", "7", "Sector", "21", "Noida"],
+    "lang": "hinglish",
+    "script": "latin",
+    "has_pin": false,
+    "positive": true
+  },
+  {
+    "id": "devanagari_pin_1",
+    "text": "पार्सल को मकान नं. 21 गांधी नगर भोपाल 462001 भेजें",
+    "address_span": "मकान नं. 21 गांधी नगर भोपाल 462001",
+    "address_tokens": ["मकान", "नं.", "21", "गांधी", "नगर", "भोपाल", "462001"],
+    "lang": "hindi",
+    "script": "devanagari",
+    "has_pin": true,
+    "positive": true
+  },
+  {
+    "id": "devanagari_no_pin_1",
+    "text": "पता है गली नं. 4 लक्ष्मी नगर दिल्ली",
+    "address_span": "गली नं. 4 लक्ष्मी नगर दिल्ली",
+    "address_tokens": ["गली", "नं.", "4", "लक्ष्मी", "नगर", "दिल्ली"],
+    "lang": "hindi",
+    "script": "devanagari",
+    "has_pin": false,
+    "positive": true
+  },
+  {
+    "id": "mixed_script_pin_1",
+    "text": "Office ka address hai 78 Connaught Place New Delhi 110001",
+    "address_span": "78 Connaught Place New Delhi 110001",
+    "address_tokens": ["78", "Connaught", "Place", "New", "Delhi", "110001"],
+    "lang": "hinglish",
+    "script": "latin",
+    "has_pin": true,
+    "positive": true
+  },
+  {
+    "id": "mixed_script_no_pin_1",
+    "text": "मेरे uncle का घर near Apollo Hospital Jubilee Hills Hyderabad",
+    "address_span": "near Apollo Hospital Jubilee Hills Hyderabad",
+    "address_tokens": ["near", "Apollo", "Hospital", "Jubilee", "Hills", "Hyderabad"],
+    "lang": "mixed",
+    "script": "mixed",
+    "has_pin": false,
+    "positive": true
+  },
+  {
+    "id": "negative_city_context_1",
+    "text": "I love Bangalore weather and Chennai food",
+    "address_span": "",
+    "address_tokens": [],
+    "lang": "english",
+    "script": "latin",
+    "has_pin": false,
+    "positive": false
+  },
+  {
+    "id": "negative_meeting_city_1",
+    "text": "The Mumbai meeting was rescheduled to next Monday",
+    "address_span": "",
+    "address_tokens": [],
+    "lang": "english",
+    "script": "latin",
+    "has_pin": false,
+    "positive": false
+  },
+  {
+    "id": "negative_pin_like_1",
+    "text": "Order number 560001 was shipped from the warehouse yesterday",
+    "address_span": "",
+    "address_tokens": [],
+    "lang": "english",
+    "script": "latin",
+    "has_pin": false,
+    "positive": false
+  },
+  {
+    "id": "negative_landmark_only_1",
+    "text": "Meet me near Apollo Hospital after lunch",
+    "address_span": "",
+    "address_tokens": [],
+    "lang": "english",
+    "script": "latin",
+    "has_pin": false,
+    "positive": false
+  }
+]

@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-04-20T03:25:48.870209+00:00",
+  "training_dir": "runs/20260420_030651_muril-address-benchmark-v1",
+  "summary": {
+    "model": "google/muril-base-cased",
+    "dataset": "data/generated/address_benchmark_v1",
+    "train_samples": 26728,
+    "best_f1": 0.8150418965869608,
+    "best_epoch": 4,
+    "training_status": "normal",
+    "best_entity": {
+      "name": "ADDRESS_LANDMARK",
+      "precision": 0.9977,
+      "recall": 1.0,
+      "f1": 0.9989,
+      "support": 437
+    },
+    "worst_entity": {
+      "name": "ADDRESS_LOCALITY",
+      "precision": 0.7017,
+      "recall": 0.8514,
+      "f1": 0.7694,
+      "support": 14795
+    }
+  },
+  "entity_performance": [
+    {
+      "name": "ADDRESS_LANDMARK",
+      "precision": 0.9977,
+      "recall": 1.0,
+      "f1": 0.9989,
+      "support": 437
+    },
+    {
+      "name": "ADDRESS_STREET",
+      "precision": 0.996,
+      "recall": 1.0,
+      "f1": 0.998,
+      "support": 740
+    },
+    {
+      "name": "ADDRESS_HOUSE",
+      "precision": 0.995,
+      "recall": 1.0,
+      "f1": 0.9975,
+      "support": 1202
+    },
+    {
+      "name": "ADDRESS_PIN",
+      "precision": 0.9946,
+      "recall": 1.0,
+      "f1": 0.9973,
+      "support": 913
+    },
+    {
+      "name": "ADDRESS_BUILDING",
+      "precision": 0.991,
+      "recall": 1.0,
+      "f1": 0.9955,
+      "support": 219
+    },
+    {
+      "name": "ADDRESS_CITY",
+      "precision": 0.968,
+      "recall": 0.9806,
+      "f1": 0.9743,
+      "support": 772
+    },
+    {
+      "name": "ADDRESS_STATE",
+      "precision": 0.7517,
+      "recall": 0.8579,
+      "f1": 0.8013,
+      "support": 1260
+    },
+    {
+      "name": "ADDRESS_LOCALITY",
+      "precision": 0.7017,
+      "recall": 0.8514,
+      "f1": 0.7694,
+      "support": 14795
+    }
+  ],
+  "error_analysis": {
+    "false_positive_count": 7110,
+    "false_negative_count": 852,
+    "false_positive_examples": [
+      {
+        "sample_idx": 0,
+        "position": 3,
+        "predicted": "I-ADDRESS_LOCALITY",
+        "actual": "O",
+        "context": "\u0915\u0940 \u0915\u0932\u0940\u0938\u093f\u092f\u093e \u0915\u0947 \u091c\u0948\u0938\u0947 \u0939\u093e\u0932\u093e\u0924"
+      },
+      {
+        "sample_idx": 0,
+        "position": 4,
+        "predicted": "I-ADDRESS_LOCALITY",
+        "actual": "O",
+        "context": "\u0915\u0932\u0940\u0938\u093f\u092f\u093e \u0915\u0947 \u091c\u0948\u0938\u0947 \u0939\u093e\u0932\u093e\u0924 \u092e\u0947\u0902"
+      },
+      {
+        "sample_idx": 0,
+        "position": 5,
+        "predicted": "I-ADDRESS_LOCALITY",
+        "actual": "O",
+        "context": "\u0915\u0947 \u091c\u0948\u0938\u0947 \u0939\u093e\u0932\u093e\u0924 \u092e\u0947\u0902 \u092d\u0940"
+      },
+      {
+        "sample_idx": 2,
+        "position": 4,
+        "predicted": "I-ADDRESS_CITY",
+        "actual": "O",
+        "context": "\u0932\u092e\u094d\u092c\u0940 \u092c\u0947\u0902\u0917\u0932\u0941\u0930\u0941 \u0909\u092a - \u0928\u0917\u0930\u0940\u092f"
+      },
+      {
+        "sample_idx": 2,
+        "position": 5,
+        "predicted": "I-ADDRESS_CITY",
+        "actual": "O",
+        "context": "\u092c\u0947\u0902\u0917\u0932\u0941\u0930\u0941 \u0909\u092a - \u0928\u0917\u0930\u0940\u092f \u092a\u0930\u093f\u0935\u0939\u0928"
+      }
+    ],
+    "false_negative_examples": [
+      {
+        "sample_idx": 7,
+        "position": 40,
+        "predicted": "O",
+        "actual": "B-ADDRESS_LOCALITY",
+        "context": ""
+      },
+      {
+        "sample_idx": 7,
+        "position": 41,
+        "predicted": "O",
+        "actual": "B-ADDRESS_LOCALITY",
+        "context": ""
+      },
+      {
+        "sample_idx": 7,
+        "position": 42,
+        "predicted": "O",
+        "actual": "B-ADDRESS_LOCALITY",
+        "context": ""
+      },
+      {
+        "sample_idx": 7,
+        "position": 43,
+        "predicted": "O",
+        "actual": "B-ADDRESS_LOCALITY",
+        "context": ""
+      },
+      {
+        "sample_idx": 26,
+        "position": 6,
+        "predicted": "O",
+        "actual": "I-ADDRESS_LOCALITY",
+        "context": "\u0928\u0947 \u092e\u0939\u093e\u092a\u0930\u093f\u0928\u093f\u0930\u094d\u0935\u093e\u0923 \u0926\u093f\u0935\u0938 \u092a\u0930 \u0921\u0949"
+      }
+    ],
+    "top_confusion_pairs": {
+      "O \u2192 B-ADDRESS_LOCALITY": 3456,
+      "O \u2192 I-ADDRESS_LOCALITY": 3233,
+      "I-ADDRESS_LOCALITY \u2192 O": 416,
+      "B-ADDRESS_LOCALITY \u2192 O": 377,
+      "O \u2192 I-ADDRESS_STATE": 241,
+      "B-ADDRESS_LOCALITY \u2192 I-ADDRESS_LOCALITY": 241,
+      "I-ADDRESS_LOCALITY \u2192 B-ADDRESS_LOCALITY": 202,
+      "O \u2192 B-ADDRESS_STATE": 139,
+      "I-ADDRESS_STATE \u2192 O": 51,
+      "B-ADDRESS_STATE \u2192 I-ADDRESS_STATE": 31
+    }
+  },
+  "training_dynamics": {
+    "best_epoch": 4,
+    "best_f1": 0.815,
+    "final_train_loss": 0.3035,
+    "final_eval_loss": 0.3311,
+    "overfitting_detected": false,
+    "plateau_detected": false,
+    "epochs_trained": 4
+  },
+  "data_quality": {
+    "total_samples": 26728,
+    "imbalance_ratio": 201.21,
+    "rare_entities": [],
+    "class_distribution_top10": {
+      "O": 452118,
+      "B-ADDRESS_LOCALITY": 21588,
+      "I-ADDRESS_STREET": 19587,
+      "B-ADDRESS_CITY": 15984,
+      "B-ADDRESS_HOUSE": 13121,
+      "I-ADDRESS_HOUSE": 13121,
+      "I-ADDRESS_LOCALITY": 12661,
+      "B-ADDRESS_STREET": 11551,
+      "I-ADDRESS_LANDMARK": 10530,
+      "B-ADDRESS_STATE": 9603
+    },
+    "token_length_stats": {
+      "min": 2,
+      "max": 783,
+      "mean": 23.39217300209518,
+      "std": 20.35633921756606
+    }
+  },
+  "throughput": {
+    "train_samples_per_second": 96.33,
+    "eval_samples_per_second": 0.0,
+    "train_runtime_seconds": 1109.82,
+    "gpu_memory_used_gb": 4.53,
+    "gpu_utilization_percent": 0.0,
+    "estimated_full_dataset_hours": 0.58
+  },
+  "ai_prompt": "## PII Model Training Analysis\n\n### Performance Summary\n- Best F1: 0.8150\n- Best entity: ADDRESS_LANDMARK (F1=1.00)\n- Worst entity: ADDRESS_LOCALITY (F1=0.77)\n\n### Issues Detected\n1. Class imbalance: 201:1 ratio\n\n### Error Analysis\n- False positives: 7110\n- False negatives: 852\n- Top confusion pairs:\n  - O \u2192 I-ADDRESS_LOCALITY: 3233\n  - O \u2192 I-ADDRESS_CITY: 14\n  - O \u2192 B-ADDRESS_LOCALITY: 3456\n\n### Training Efficiency\n- Throughput: 96.3 samples/sec\n- GPU memory: 4.5 GB\n- Estimated full dataset: 0.6 hours\n\n---\nBased on this analysis, please suggest improvements for:\n3. Handling class imbalance"
+}

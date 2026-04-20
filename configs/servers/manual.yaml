@@ -1,0 +1,5 @@
+provider: manual
+host: ${REMOTE_SSH_ALIAS:-gpu-box}
+workdir: ${REMOTE_WORKDIR:-/home/ubuntu/pii-model-oss}
+cache_dir: ${REMOTE_CACHE_DIR:-/home/ubuntu/.cache/huggingface}
+default_machine: ${REMOTE_DEFAULT_MACHINE:-fixed}

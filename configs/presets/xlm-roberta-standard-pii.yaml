@@ -1,0 +1,22 @@
+extends:
+  - ../base.yaml
+  - ../models/xlm-roberta-base.yaml
+  - ../datasets/ai4privacy.yaml
+
+profile_name: xlm-roberta-standard-pii
+server: lightning
+
+entities:
+  - FIRSTNAME
+  - LASTNAME
+  - EMAIL
+  - PHONENUMBER
+  - STREET
+  - CITY
+  - ZIPCODE
+  - DOB
+  - SSN
+  - ACCOUNTNUMBER
+  - CREDITCARDNUMBER
+  - USERNAME
+  - COMPANYNAME

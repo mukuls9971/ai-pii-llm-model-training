@@ -1,0 +1,7 @@
+extends:
+  - ./xlm-roberta-standard-pii-target.yaml
+
+profile_name: xlm-roberta-standard-pii-target-weighted
+
+training:
+  use_weighted_loss: true

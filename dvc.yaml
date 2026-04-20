@@ -1,0 +1,29 @@
+stages:
+  train:
+    cmd: uv run python main.py train --profile ${profile}
+    deps:
+      - main.py
+      - src/pii_model
+      - configs
+    params:
+      - profile
+    outs:
+      - runs
+
+  evaluate:
+    cmd: uv run python main.py evaluate --profile ${profile}
+    deps:
+      - main.py
+      - src/pii_model
+      - configs
+    params:
+      - profile
+
+  benchmark:
+    cmd: uv run python main.py benchmark --profile ${profile}
+    deps:
+      - main.py
+      - src/pii_model
+      - configs
+    params:
+      - profile

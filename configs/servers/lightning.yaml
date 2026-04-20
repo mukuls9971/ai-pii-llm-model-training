@@ -1,0 +1,9 @@
+provider: lightning
+host: ${LIGHTNING_SSH_ALIAS:-gpu-studio}
+workdir: ${LIGHTNING_REMOTE_WORKDIR:-/teamspace/studios/this_studio/pii-model-oss}
+cache_dir: ${LIGHTNING_CACHE_DIR:-/teamspace/studios/this_studio/hf_cache}
+default_machine: ${LIGHTNING_DEFAULT_MACHINE:-L4}
+
+lightning:
+  studio_name: ${LIGHTNING_STUDIO_NAME:-pii-model-oss}
+  teamspace: ${LIGHTNING_TEAMSPACE:-your-org/your-teamspace}

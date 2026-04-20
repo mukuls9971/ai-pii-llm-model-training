@@ -1,0 +1,22 @@
+extends:
+  - ../base.yaml
+  - ../models/muril-base-cased.yaml
+  - ../datasets/ai4privacy.yaml
+
+profile_name: muril-standard-pii
+server: lightning
+
+entities:
+  - FIRSTNAME
+  - LASTNAME
+  - EMAIL
+  - PHONENUMBER
+  - STREET
+  - CITY
+  - ZIPCODE
+  - DOB
+  - SSN
+  - ACCOUNTNUMBER
+  - CREDITCARDNUMBER
+  - USERNAME
+  - COMPANYNAME

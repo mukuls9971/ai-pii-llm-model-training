@@ -1,0 +1,60 @@
+extends:
+  - ../base.yaml
+  - ../models/hing-bert.yaml
+  - ../datasets/ai4privacy.yaml
+
+profile_name: hing-bert-address-detect-v1
+server: lightning
+
+entities:
+  - ADDRESS_HOUSE
+  - ADDRESS_BUILDING
+  - ADDRESS_STREET
+  - ADDRESS_LANDMARK
+  - ADDRESS_LOCALITY
+  - ADDRESS_CITY
+  - ADDRESS_DISTRICT
+  - ADDRESS_STATE
+  - ADDRESS_PIN
+
+dataset:
+  label_mapping:
+    STREET: ADDRESS_STREET
+    CITY: ADDRESS_CITY
+    ZIPCODE: ADDRESS_PIN
+  split_seed: 42
+  validation_split_ratio: 0.1
+  test_split_ratio: 0.1
+
+training:
+  max_length: 192
+  subset_size: -1
+  epochs: 4
+  batch_size: 8
+  eval_batch_size: 16
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  augmentation_probability: 0.0
+  use_weighted_loss: true
+  logging_steps: 50
+  save_strategy: epoch
+  eval_strategy: epoch
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: f1
+  early_stopping_patience: 2
+  push_to_hub: false
+  report_to: none
+  lora:
+    enabled: false
+
+evaluation:
+  subset_size: -1
+  batch_size: 16
+
+benchmark:
+  subset_size: 100
+  batch_size: 8
+  filter_english: true

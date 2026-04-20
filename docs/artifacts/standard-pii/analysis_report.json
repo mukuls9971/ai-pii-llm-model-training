@@ -1,0 +1,254 @@
+{
+  "generated_at": "2026-04-19T18:48:43.549503+00:00",
+  "training_dir": "runs/20260419_182820_xlm-roberta-standard-pii-target-max128",
+  "summary": {
+    "model": "FacebookAI/xlm-roberta-base",
+    "dataset": "ai4privacy/pii-masking-200k",
+    "train_samples": 34800,
+    "best_f1": 0.9484582154029495,
+    "best_epoch": 4,
+    "training_status": "normal",
+    "best_entity": {
+      "name": "SSN",
+      "precision": 0.9949,
+      "recall": 0.9974,
+      "f1": 0.9962,
+      "support": 392
+    },
+    "worst_entity": {
+      "name": "DOB",
+      "precision": 0.685,
+      "recall": 0.6444,
+      "f1": 0.6641,
+      "support": 270
+    }
+  },
+  "entity_performance": [
+    {
+      "name": "SSN",
+      "precision": 0.9949,
+      "recall": 0.9974,
+      "f1": 0.9962,
+      "support": 392
+    },
+    {
+      "name": "EMAIL",
+      "precision": 0.9962,
+      "recall": 0.9924,
+      "f1": 0.9943,
+      "support": 525
+    },
+    {
+      "name": "USERNAME",
+      "precision": 0.9757,
+      "recall": 0.9891,
+      "f1": 0.9824,
+      "support": 366
+    },
+    {
+      "name": "COMPANYNAME",
+      "precision": 0.9663,
+      "recall": 0.9906,
+      "f1": 0.9783,
+      "support": 318
+    },
+    {
+      "name": "ACCOUNTNUMBER",
+      "precision": 0.969,
+      "recall": 0.9843,
+      "f1": 0.9766,
+      "support": 508
+    },
+    {
+      "name": "PHONENUMBER",
+      "precision": 0.9706,
+      "recall": 0.9738,
+      "f1": 0.9722,
+      "support": 305
+    },
+    {
+      "name": "STREET",
+      "precision": 0.9612,
+      "recall": 0.9738,
+      "f1": 0.9675,
+      "support": 382
+    },
+    {
+      "name": "FIRSTNAME",
+      "precision": 0.9651,
+      "recall": 0.964,
+      "f1": 0.9645,
+      "support": 1748
+    },
+    {
+      "name": "LASTNAME",
+      "precision": 0.9481,
+      "recall": 0.9571,
+      "f1": 0.9526,
+      "support": 630
+    },
+    {
+      "name": "CITY",
+      "precision": 0.9263,
+      "recall": 0.9323,
+      "f1": 0.9293,
+      "support": 310
+    },
+    {
+      "name": "ZIPCODE",
+      "precision": 0.8939,
+      "recall": 0.9318,
+      "f1": 0.9124,
+      "support": 425
+    },
+    {
+      "name": "CREDITCARDNUMBER",
+      "precision": 0.875,
+      "recall": 0.913,
+      "f1": 0.8936,
+      "support": 506
+    },
+    {
+      "name": "DOB",
+      "precision": 0.685,
+      "recall": 0.6444,
+      "f1": 0.6641,
+      "support": 270
+    }
+  ],
+  "error_analysis": {
+    "false_positive_count": 1091,
+    "false_negative_count": 1079,
+    "false_positive_examples": [
+      {
+        "sample_idx": 51,
+        "position": 22,
+        "predicted": "B-ZIPCODE",
+        "actual": "O",
+        "context": "##60 tom ##or ##row ."
+      },
+      {
+        "sample_idx": 51,
+        "position": 23,
+        "predicted": "B-ZIPCODE",
+        "actual": "O",
+        "context": "tom ##or ##row . This"
+      },
+      {
+        "sample_idx": 94,
+        "position": 123,
+        "predicted": "B-PHONENUMBER",
+        "actual": "O",
+        "context": ""
+      },
+      {
+        "sample_idx": 98,
+        "position": 5,
+        "predicted": "I-STREET",
+        "actual": "O",
+        "context": "Point Office ' s Plan"
+      },
+      {
+        "sample_idx": 111,
+        "position": 14,
+        "predicted": "B-USERNAME",
+        "actual": "O",
+        "context": "##1 filed personal injury claim"
+      }
+    ],
+    "false_negative_examples": [
+      {
+        "sample_idx": 9,
+        "position": 19,
+        "predicted": "O",
+        "actual": "B-DOB",
+        "context": "12 - 09 ##T ##12"
+      },
+      {
+        "sample_idx": 9,
+        "position": 20,
+        "predicted": "O",
+        "actual": "I-DOB",
+        "context": "- 09 ##T ##12 :"
+      },
+      {
+        "sample_idx": 9,
+        "position": 21,
+        "predicted": "O",
+        "actual": "I-DOB",
+        "context": "09 ##T ##12 : 49"
+      },
+      {
+        "sample_idx": 9,
+        "position": 22,
+        "predicted": "O",
+        "actual": "I-DOB",
+        "context": "##T ##12 : 49 :"
+      },
+      {
+        "sample_idx": 9,
+        "position": 23,
+        "predicted": "O",
+        "actual": "I-DOB",
+        "context": "##12 : 49 : 11"
+      }
+    ],
+    "top_confusion_pairs": {
+      "I-DOB \u2192 O": 460,
+      "O \u2192 I-CREDITCARDNUMBER": 443,
+      "I-CREDITCARDNUMBER \u2192 O": 320,
+      "O \u2192 I-DOB": 213,
+      "B-DOB \u2192 O": 87,
+      "O \u2192 B-CREDITCARDNUMBER": 57,
+      "O \u2192 I-ZIPCODE": 52,
+      "O \u2192 B-DOB": 44,
+      "O \u2192 B-FIRSTNAME": 38,
+      "O \u2192 B-ZIPCODE": 36
+    }
+  },
+  "training_dynamics": {
+    "best_epoch": 4,
+    "best_f1": 0.9485,
+    "final_train_loss": 0.1495,
+    "final_eval_loss": 0.0273,
+    "overfitting_detected": false,
+    "plateau_detected": false,
+    "epochs_trained": 4
+  },
+  "data_quality": {
+    "total_samples": 34800,
+    "imbalance_ratio": 82475.67,
+    "rare_entities": [
+      "I-SEX",
+      "I-CREDITCARDCVV",
+      "I-ORDINALDIRECTION"
+    ],
+    "class_distribution_top10": {
+      "O": 989708,
+      "I-USERAGENT": 67113,
+      "I-IPV6": 56417,
+      "I-BITCOINADDRESS": 50948,
+      "I-ETHEREUMADDRESS": 38465,
+      "I-EMAIL": 29150,
+      "I-IP": 28762,
+      "I-URL": 24525,
+      "I-IBAN": 22669,
+      "I-PASSWORD": 19465
+    },
+    "token_length_stats": {
+      "min": 9,
+      "max": 683,
+      "mean": 49.01373563218391,
+      "std": 21.785326334859356
+    }
+  },
+  "throughput": {
+    "train_samples_per_second": 117.77,
+    "eval_samples_per_second": 0.0,
+    "train_runtime_seconds": 1181.96,
+    "gpu_memory_used_gb": 5.2,
+    "gpu_utilization_percent": 0.0,
+    "estimated_full_dataset_hours": 0.47
+  },
+  "ai_prompt": "## PII Model Training Analysis\n\n### Performance Summary\n- Best F1: 0.9485\n- Best entity: SSN (F1=1.00)\n- Worst entity: DOB (F1=0.66)\n\n### Low Performing Entities (F1 < 0.7)\n- DOB: F1=0.66, Precision=0.69, Recall=0.64\n\n### Issues Detected\n1. Class imbalance: 82476:1 ratio\n2. Rare entities with <100 samples: 3\n\n### Error Analysis\n- False positives: 1091\n- False negatives: 1079\n- Top confusion pairs:\n  - B-DOB \u2192 O: 87\n  - I-DOB \u2192 O: 460\n  - B-PHONENUMBER \u2192 O: 1\n\n### Training Efficiency\n- Throughput: 117.8 samples/sec\n- GPU memory: 5.2 GB\n- Estimated full dataset: 0.5 hours\n\n---\nBased on this analysis, please suggest improvements for:\n1. Improving performance for: DOB\n3. Handling class imbalance"
+}
